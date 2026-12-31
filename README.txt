@@ -1,18 +1,12 @@
-THE GOD EMPEROR - ANDROID APK BUILD PROJECT
+SPIDER-MAN: THE ENDLESS WAR — RECOVERED PROTOTYPE PACK
 
-This project wraps the Stage 6 browser prototype in a fullscreen Android WebView.
-The APK is built in GitHub Actions (cloud); this ZIP is source code, not an APK.
+Included recovered HTML prototypes:
+- Stage 1: original early gameplay prototype
+- Stage 5: progression update with suit and gadget shop
+- Stage 6: God Emperor final showdown and face reveal
 
-PHONE-ONLY BUILD STEPS:
-1. Sign in or create a free account at https://github.com
-2. Create a new empty repository named god-emperor-android.
-3. Upload all files and folders from this ZIP to the repository root.
-4. Open the repository's Actions tab.
-5. Select "Build Android APK" and tap "Run workflow" (or wait for the first push build).
-6. When the workflow finishes successfully, open that run and download the artifact named
-   "The-God-Emperor-APK". GitHub may ask you to sign in again.
-7. Extract the downloaded artifact ZIP and install app-debug.apk on your Android phone.
-   If Android blocks it, allow installation from that browser/files app when prompted.
+IMPORTANT:
+The saved project files currently available to recover contain Stage 1, Stage 5, and Stage 6.
+Separate Stage 2, Stage 3, and Stage 4 prototype files were not found in the available conversation/library files, so they are not included in this archive. This pack does not pretend to contain those missing stages.
 
-The app needs internet access because the prototype loads its 3D engine from an online CDN.
-This is an early prototype, not a polished commercial game. It is unsigned debug output.
+Each HTML file can be opened in a modern browser. These are early browser prototypes, not finished 3D commercial games or APKs.
